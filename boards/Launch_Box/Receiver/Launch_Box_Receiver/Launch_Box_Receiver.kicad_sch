@@ -6948,6 +6948,30 @@
 		)
 		(uuid "ef28300f-c895-4b56-b119-427c68b90071")
 	)
+	(global_label "cmp_out_reg_rail"
+		(shape input)
+		(at 46.99 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3abfe1c7-4f25-4992-8db5-f4028de6a6a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.9184 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "cmp_in_reg_rail"
 		(shape input)
 		(at 35.56 173.99 0)
@@ -6972,7 +6996,7 @@
 			)
 		)
 	)
-	(global_label "cmp_out_reg_rail"
+	(global_label "cmp_in_reg_rail"
 		(shape input)
 		(at 46.99 54.61 180)
 		(fields_autoplaced yes)
@@ -6982,33 +7006,9 @@
 			)
 			(justify right)
 		)
-		(uuid "a875b1ab-3e64-4b89-8313-7e00bf5fd245")
+		(uuid "56b81fb9-5459-4e98-bbd1-eebc94772ac0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 27.9184 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "cmp_in_reg_rail"
-		(shape input)
-		(at 46.99 52.07 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cf4ec976-6a96-4df1-8bfe-8249997311a4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.1883 52.07 0)
+			(at 29.1883 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7142,6 +7142,17 @@
 			(justify right)
 		)
 		(uuid "1a943328-05dd-4b3d-a5de-985d9d0785f1")
+	)
+	(hierarchical_label "IGN1_SENSE"
+		(shape output)
+		(at 43.18 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c8646b4-9ed9-4fc8-9712-002f50210daf")
 	)
 	(hierarchical_label "USB_D+"
 		(shape bidirectional)
@@ -7374,17 +7385,6 @@
 		)
 		(uuid "52fcb32d-ada8-4416-8541-c5387bf41412")
 	)
-	(hierarchical_label "IGN2_SENSE"
-		(shape output)
-		(at 43.18 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "56c1be89-c737-42d8-a53a-d0cefa0fad9e")
-	)
 	(hierarchical_label "SX1262_CS"
 		(shape input)
 		(at 81.28 39.37 0)
@@ -7505,17 +7505,6 @@
 			(justify right)
 		)
 		(uuid "70fbfce5-1ae8-4192-92f3-dd3ff47f6105")
-	)
-	(hierarchical_label "IGN1_SENSE"
-		(shape output)
-		(at 43.18 44.45 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7319aad7-a81a-4dc4-a23e-2a729c33b1b8")
 	)
 	(hierarchical_label "SX1262_GPIO_1"
 		(shape output)
@@ -7857,6 +7846,17 @@
 			(justify left)
 		)
 		(uuid "c1ace567-951f-4bd1-841a-388d484f43cf")
+	)
+	(hierarchical_label "IGN2_SENSE"
+		(shape output)
+		(at 43.18 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c29b183d-e7b8-4305-8ee0-d43a8c7186a4")
 	)
 	(hierarchical_label "PG"
 		(shape output)
