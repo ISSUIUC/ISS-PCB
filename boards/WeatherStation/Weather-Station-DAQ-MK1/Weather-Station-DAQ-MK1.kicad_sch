@@ -6287,14 +6287,6 @@
 		(uuid "f36090ac-788f-4d07-8255-975f94990734")
 	)
 	(no_connect
-		(at 72.39 63.5)
-		(uuid "023b54d7-065a-4d1e-8c46-7c0dde5c5815")
-	)
-	(no_connect
-		(at 72.39 48.26)
-		(uuid "4f0cc369-1129-4344-8a98-83835b0beb08")
-	)
-	(no_connect
 		(at 43.18 160.02)
 		(uuid "5d9962f4-c1ad-4a20-876d-7fa51444a7f0")
 	)
@@ -6333,10 +6325,6 @@
 	(no_connect
 		(at 29.21 209.55)
 		(uuid "c3cc227a-7940-42b4-a642-adc1b4aa911e")
-	)
-	(no_connect
-		(at 72.39 66.04)
-		(uuid "cf2db0ec-e16a-4044-96cb-8b8373d4a5ad")
 	)
 	(no_connect
 		(at 287.02 58.42)
@@ -7900,6 +7888,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 48.26) (xy 72.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbda982e-ca13-4749-890c-97cdb5cc62a5")
+	)
+	(wire
+		(pts
 			(xy 102.87 76.2) (xy 106.68 76.2)
 		)
 		(stroke
@@ -8486,14 +8484,14 @@
 	)
 	(hierarchical_label "SPI_MOSI"
 		(shape input)
-		(at 158.75 260.35 180)
+		(at 68.58 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0f38db44-a8d8-466d-81a5-1842707a0e61")
+		(uuid "0f4a5324-724d-450f-ad47-e990f0f9f8b4")
 	)
 	(hierarchical_label "UART_RX"
 		(shape output)
@@ -8506,6 +8504,17 @@
 		)
 		(uuid "151bf362-b28a-4d4e-bfae-446e93e66d33")
 	)
+	(hierarchical_label "SPI_MISO"
+		(shape output)
+		(at 158.75 260.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17fee994-6750-46d2-89aa-7fdf5c98d845")
+	)
 	(hierarchical_label "VBAT_SENSE"
 		(shape output)
 		(at 68.58 50.8 180)
@@ -8517,6 +8526,17 @@
 		)
 		(uuid "1a297ce4-a7c6-45d4-ab41-ea1f7c34f6ef")
 	)
+	(hierarchical_label "SPI_MOSI"
+		(shape input)
+		(at 158.75 262.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1bfb4d2c-a7c8-4295-9c6a-2c3e059a91ad")
+	)
 	(hierarchical_label "RS485_B-"
 		(shape bidirectional)
 		(at 200.66 44.45 0)
@@ -8527,17 +8547,6 @@
 			(justify left)
 		)
 		(uuid "1c151a18-127a-41a9-ba3e-5a186d01412c")
-	)
-	(hierarchical_label "MAX_3_FAULT"
-		(shape output)
-		(at 106.68 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1c946047-03b1-40ef-8de1-dafbf6579c32")
 	)
 	(hierarchical_label "UART_TX"
 		(shape input)
@@ -8616,17 +8625,6 @@
 		)
 		(uuid "23657940-225e-4eea-8011-ca739ae2ccca")
 	)
-	(hierarchical_label "MAX_2_FAULT"
-		(shape output)
-		(at 106.68 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "243dcc0e-a51a-46e9-96ef-fc309e040cff")
-	)
 	(hierarchical_label "LR2021_CS"
 		(shape input)
 		(at 224.79 254 0)
@@ -8637,6 +8635,28 @@
 			(justify left)
 		)
 		(uuid "2759543e-0b0c-4987-ba7b-60204e5f7181")
+	)
+	(hierarchical_label "I2C_SDA"
+		(shape bidirectional)
+		(at 106.68 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "34e7cfa0-f71b-4c18-9b2c-8670bc52bddc")
+	)
+	(hierarchical_label "MAX_3_DATA_READY"
+		(shape output)
+		(at 68.58 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3b07cd09-3298-42d8-8f76-28858500d02e")
 	)
 	(hierarchical_label "SD_CMD"
 		(shape input)
@@ -8671,17 +8691,6 @@
 		)
 		(uuid "4b91a68a-2f4c-4acc-a061-727ce962497a")
 	)
-	(hierarchical_label "MAX_1_DATA_READY"
-		(shape output)
-		(at 106.68 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4be50c72-95a1-45fc-95ad-3026c61bc354")
-	)
 	(hierarchical_label "LR2021_GPIO7"
 		(shape bidirectional)
 		(at 289.56 52.07 0)
@@ -8715,17 +8724,6 @@
 		)
 		(uuid "52f5f3a8-ea60-402a-9c0e-8f8161e224b8")
 	)
-	(hierarchical_label "I2C_SCL"
-		(shape bidirectional)
-		(at 68.58 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "532ce7ad-1e52-4d35-8f52-c8c414ab186b")
-	)
 	(hierarchical_label "MAX_2_T_PLUS"
 		(shape output)
 		(at 359.41 82.55 180)
@@ -8736,17 +8734,6 @@
 			(justify right)
 		)
 		(uuid "544481c4-5ee7-4e54-accb-045c87397029")
-	)
-	(hierarchical_label "MAX_2_DATA_READY"
-		(shape output)
-		(at 106.68 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "55babe41-05ca-4484-86eb-d086bab856c4")
 	)
 	(hierarchical_label "MAX_CS_2"
 		(shape output)
@@ -8847,6 +8834,17 @@
 		)
 		(uuid "70a40ecd-a170-41cc-a6eb-9d640990d4ca")
 	)
+	(hierarchical_label "MAX_3_FAULT"
+		(shape output)
+		(at 68.58 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "75054438-253f-4867-99a2-9c6a9134d554")
+	)
 	(hierarchical_label "USB_D-"
 		(shape bidirectional)
 		(at 106.68 48.26 0)
@@ -8857,6 +8855,17 @@
 			(justify left)
 		)
 		(uuid "7518c168-f515-4012-b726-c2e99a92b432")
+	)
+	(hierarchical_label "SAM_RESET"
+		(shape output)
+		(at 106.68 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76f430e6-fbc4-48a5-982a-73781c155305")
 	)
 	(hierarchical_label "RESET_SW"
 		(shape input)
@@ -8869,6 +8878,17 @@
 		)
 		(uuid "79619612-83ac-4d30-9dd3-2ab81d6a8032")
 	)
+	(hierarchical_label "I2C_SCL"
+		(shape bidirectional)
+		(at 106.68 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7992357f-a962-4313-9263-7b245eb3a2b9")
+	)
 	(hierarchical_label "RS485_B-"
 		(shape bidirectional)
 		(at 48.26 242.57 180)
@@ -8879,17 +8899,6 @@
 			(justify right)
 		)
 		(uuid "7aad246f-583f-46fc-9558-bdb14b05d8fc")
-	)
-	(hierarchical_label "MAX_1_FAULT"
-		(shape output)
-		(at 106.68 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7c4c3b86-8611-4727-a216-0f162b321a5b")
 	)
 	(hierarchical_label "MAX_CS_1"
 		(shape output)
@@ -8912,6 +8921,17 @@
 			(justify left)
 		)
 		(uuid "7cba3e63-8ed4-47c9-b3ac-43e12740d7ac")
+	)
+	(hierarchical_label "MAX_1_FAULT"
+		(shape output)
+		(at 68.58 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f6668f3-2584-4cc7-bcd9-04374de4fa69")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -9045,17 +9065,6 @@
 		)
 		(uuid "8982f321-587f-42f4-9375-c2ec921c284b")
 	)
-	(hierarchical_label "I2C_SDA"
-		(shape bidirectional)
-		(at 68.58 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "8e56a88e-2564-4d39-a5d9-31bcd3854678")
-	)
 	(hierarchical_label "LR2021_GPIO7"
 		(shape bidirectional)
 		(at 106.68 81.28 0)
@@ -9177,6 +9186,17 @@
 		)
 		(uuid "a000ed6b-69d2-41aa-ba15-49f227a85416")
 	)
+	(hierarchical_label "MAX_2_FAULT"
+		(shape output)
+		(at 68.58 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a0544800-f037-4455-91ad-24e8f4bfd450")
+	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
 		(at 101.6 139.7 180)
@@ -9265,6 +9285,17 @@
 		)
 		(uuid "abd05c21-cb5f-4d85-8053-0a886769a62d")
 	)
+	(hierarchical_label "MAX_1_DATA_READY"
+		(shape output)
+		(at 72.39 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad8be1c7-ba27-41ed-bfc2-aa5a8a4c5669")
+	)
 	(hierarchical_label "MAX_3_DATA_READY"
 		(shape output)
 		(at 359.41 68.58 180)
@@ -9297,17 +9328,6 @@
 			(justify right)
 		)
 		(uuid "b50e65b5-3c9f-4b9c-812a-53e2bd8f8ef6")
-	)
-	(hierarchical_label "SPI_MISO"
-		(shape output)
-		(at 68.58 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b6748cf1-3f0d-4e0b-94c9-49a347e9fe85")
 	)
 	(hierarchical_label "I2C_SDA"
 		(shape bidirectional)
@@ -9430,6 +9450,17 @@
 		)
 		(uuid "cd548b58-fe02-482a-89b1-95326d006f7d")
 	)
+	(hierarchical_label "SPI_MISO"
+		(shape output)
+		(at 68.58 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1e57b49-beb2-4c96-8b02-c073277505dd")
+	)
 	(hierarchical_label "SD_DAT0"
 		(shape bidirectional)
 		(at 224.79 261.62 0)
@@ -9440,17 +9471,6 @@
 			(justify left)
 		)
 		(uuid "d6915d27-105e-4b67-a79f-7504d34fae5a")
-	)
-	(hierarchical_label "SPI_MOSI"
-		(shape input)
-		(at 68.58 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d7606af5-1183-4ab6-9a39-e7a894d8d24a")
 	)
 	(hierarchical_label "SD_CLK"
 		(shape bidirectional)
@@ -9507,16 +9527,16 @@
 		)
 		(uuid "e0534907-b848-46aa-ab5f-eaa68bd3f79e")
 	)
-	(hierarchical_label "MAX_3_DATA_READY"
+	(hierarchical_label "MAX_2_DATA_READY"
 		(shape output)
-		(at 106.68 66.04 0)
+		(at 72.39 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "e2c04703-e16f-42c5-8e2d-8f77dac191c6")
+		(uuid "e51f833c-547f-41ac-bca2-f7ad8be8c3e4")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
@@ -9529,17 +9549,6 @@
 		)
 		(uuid "e943c95b-3e24-44f4-82ec-7d8b3154e3d1")
 	)
-	(hierarchical_label "SPI_MISO"
-		(shape output)
-		(at 158.75 262.89 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ede7e092-fb0e-489f-82d0-05758ff22910")
-	)
 	(hierarchical_label "LR2021_BUSY"
 		(shape bidirectional)
 		(at 106.68 71.12 0)
@@ -9550,17 +9559,6 @@
 			(justify left)
 		)
 		(uuid "f24b44ab-79c0-45f2-bfed-febb3407810b")
-	)
-	(hierarchical_label "SAM_RESET"
-		(shape output)
-		(at 68.58 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f5289058-a7ff-4728-a9b9-a07af28e7dff")
 	)
 	(hierarchical_label "SD_CLK"
 		(shape bidirectional)
