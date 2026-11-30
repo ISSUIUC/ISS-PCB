@@ -5391,6 +5391,12 @@
 		(uuid "8ace2935-7850-4fd8-b18b-98c7e4e77e35")
 	)
 	(junction
+		(at 154.94 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac0bd953-4987-47d0-87de-bb1ca56224dd")
+	)
+	(junction
 		(at 228.6 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5686,6 +5692,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 40.64) (xy 168.91 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33b6f6e1-18f2-4260-a261-6e642cbd5c44")
+	)
+	(wire
+		(pts
 			(xy 50.8 134.62) (xy 52.07 134.62)
 		)
 		(stroke
@@ -5736,6 +5752,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 40.64) (xy 158.75 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ddc24f4-8979-438f-8ec7-b8351070ecab")
+	)
+	(wire
+		(pts
 			(xy 261.62 101.6) (xy 261.62 99.06)
 		)
 		(stroke
@@ -5743,6 +5769,16 @@
 			(type default)
 		)
 		(uuid "461bee13-3004-4713-8a1f-dfa6c016d524")
+	)
+	(wire
+		(pts
+			(xy 154.94 40.64) (xy 154.94 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47730099-85da-476c-a12f-19aa9e3704d9")
 	)
 	(wire
 		(pts
@@ -6036,7 +6072,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 36.83) (xy 154.94 41.91)
+			(xy 154.94 36.83) (xy 154.94 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6173,6 +6209,16 @@
 			(type default)
 		)
 		(uuid "b13c0336-ad94-4082-9112-aba8e1a929a9")
+	)
+	(wire
+		(pts
+			(xy 166.37 40.64) (xy 168.91 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b54e5ae4-4744-4e3e-8268-1a2992c1b1aa")
 	)
 	(wire
 		(pts
@@ -7551,10 +7597,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "42a2fdd5-7072-4ee8-ae18-98bccf1a8760")
 		(property "Reference" "U2"
-			(at 156.9086 41.91 0)
+			(at 133.096 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7565,7 +7610,7 @@
 			)
 		)
 		(property "Value" "CORE1262-868M"
-			(at 156.9086 44.45 0)
+			(at 132.842 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9295,6 +9340,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 168.91 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7a70936-80b3-491c-bdc3-784ab29fd605")
+		(property "Reference" "#PWR042"
+			(at 168.91 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a4379ab-e90c-492a-be53-e8281657f6a1")
+		)
+		(instances
+			(project "Launch_Box_Ground"
+				(path "/2b5e7e56-ffd4-4bdd-9f09-81cb3d76eb60"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_Coaxial")
 		(at 254 30.48 0)
 		(unit 1)
@@ -9941,6 +10064,86 @@
 			(project "Launch_Box_Ground"
 				(path "/2b5e7e56-ffd4-4bdd-9f09-81cb3d76eb60"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 162.56 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa59335e-da98-4461-8fd4-8e7d0df50d5b")
+		(property "Reference" "C12"
+			(at 162.56 33.02 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 162.56 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 166.37 39.6748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 162.56 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "033c74ed-54c3-4829-bc3d-f0f2509d6fe0")
+		)
+		(pin "2"
+			(uuid "d2ae3494-0603-4387-95e6-36adca9c7f3f")
+		)
+		(instances
+			(project "Launch_Box_Ground"
+				(path "/2b5e7e56-ffd4-4bdd-9f09-81cb3d76eb60"
+					(reference "C12")
 					(unit 1)
 				)
 			)
