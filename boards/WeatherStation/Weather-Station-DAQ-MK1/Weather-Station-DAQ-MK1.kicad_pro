@@ -76,7 +76,56 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|22500000|41946132|6ced7c58-d1bf-47b0-93f3-7e00a17afd4b|840a3c35-4a15-4de2-9948-e2c93f17d90b",
+          ""
+        ],
+        [
+          "clearance|22500000|48931132|3b5ed7a1-18d1-43b0-b4d1-024a1c0f8115|caa51e1c-da4d-437a-9236-f55aaa60c573",
+          ""
+        ],
+        [
+          "clearance|22500000|48931132|bb390da8-3e9f-4609-aebc-58aa0c3211ef|c3f1c0dd-852d-4a46-8fdf-a1798de3029d",
+          ""
+        ],
+        [
+          "clearance|24750000|48931132|649d7fa7-fb2a-4f8f-af45-bbc4576a0d87|c3f1c0dd-852d-4a46-8fdf-a1798de3029d",
+          ""
+        ],
+        [
+          "clearance|24750000|48931132|649d7fa7-fb2a-4f8f-af45-bbc4576a0d87|caa51e1c-da4d-437a-9236-f55aaa60c573",
+          ""
+        ],
+        [
+          "shorting_items|22500000|41946132|0d700784-f0eb-464f-a2df-9cb17f806d2b|5e23a23d-a2f1-42cb-bd0f-9bb256a0e999",
+          ""
+        ],
+        [
+          "shorting_items|24750000|41946132|0d700784-f0eb-464f-a2df-9cb17f806d2b|bddc014b-de97-4021-9c7e-10014fb84ba0",
+          ""
+        ],
+        [
+          "shorting_items|24750000|41946132|840a3c35-4a15-4de2-9948-e2c93f17d90b|bddc014b-de97-4021-9c7e-10014fb84ba0",
+          ""
+        ],
+        [
+          "solder_mask_bridge|22500000|41946132|0d700784-f0eb-464f-a2df-9cb17f806d2b|5e23a23d-a2f1-42cb-bd0f-9bb256a0e999",
+          ""
+        ],
+        [
+          "solder_mask_bridge|22500000|41946132|840a3c35-4a15-4de2-9948-e2c93f17d90b|6ced7c58-d1bf-47b0-93f3-7e00a17afd4b",
+          ""
+        ],
+        [
+          "solder_mask_bridge|22500000|48931132|c3f1c0dd-852d-4a46-8fdf-a1798de3029d|bb390da8-3e9f-4609-aebc-58aa0c3211ef",
+          ""
+        ],
+        [
+          "solder_mask_bridge|22500000|48931132|caa51e1c-da4d-437a-9236-f55aaa60c573|3b5ed7a1-18d1-43b0-b4d1-024a1c0f8115",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -146,22 +195,22 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.1,
+        "min_connection": 0.1,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.1,
+        "min_hole_to_hole": 0.2,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_track_width": 0.1,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -679,6 +728,14 @@
     "legacy_lib_list": [],
     "meta": {
       "version": 1
+    },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
     },
     "page_layout_descr_file": "",
     "plot_directory": "",

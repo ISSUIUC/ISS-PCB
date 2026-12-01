@@ -9,7 +9,7 @@
 		(date "2026-11-25")
 		(rev "A")
 		(company "Illinois Space Society")
-		(comment 3 "Aaryamaan Saini, Eddie Tang")
+		(comment 3 "Aaryamaan Saini, Kacper Paraniuk, Eddie Tang")
 		(comment 4 "Contributors: Phillip Raczka, Gwyneth Straiton, Linus Mitchell, Harish Shankar,")
 	)
 	(lib_symbols
@@ -6648,6 +6648,10 @@
 		(uuid "5d9962f4-c1ad-4a20-876d-7fa51444a7f0")
 	)
 	(no_connect
+		(at 106.68 60.96)
+		(uuid "5dbbf032-7dde-480d-a878-bcbfff12938e")
+	)
+	(no_connect
 		(at 43.18 162.56)
 		(uuid "7a62b527-3ab1-4c8d-9430-cc3db46ba87c")
 	)
@@ -6682,6 +6686,10 @@
 	(no_connect
 		(at 102.87 83.82)
 		(uuid "d846e6c6-eced-41ec-b70f-418ef136d798")
+	)
+	(no_connect
+		(at 102.87 86.36)
+		(uuid "e9b34711-4c50-48cd-8f6b-2f681ee37909")
 	)
 	(no_connect
 		(at 264.16 41.91)
@@ -7853,16 +7861,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 86.36) (xy 102.87 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8045356c-4ba0-4d34-816a-a1fa3ccdece7")
-	)
-	(wire
-		(pts
 			(xy 220.98 259.08) (xy 224.79 259.08)
 		)
 		(stroke
@@ -9018,17 +9016,6 @@
 		)
 		(uuid "0c01a398-ad21-40a7-b8b3-bf99a5bb80f0")
 	)
-	(hierarchical_label "SPI_MOSI"
-		(shape input)
-		(at 68.58 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0f4a5324-724d-450f-ad47-e990f0f9f8b4")
-	)
 	(hierarchical_label "UART_RX"
 		(shape output)
 		(at 175.26 49.53 180)
@@ -9205,6 +9192,17 @@
 		)
 		(uuid "34e7cfa0-f71b-4c18-9b2c-8670bc52bddc")
 	)
+	(hierarchical_label "MAX_3_DATA_READY"
+		(shape output)
+		(at 68.58 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "350ecb81-4b2e-4d8d-a5cb-2888b2b1aa3c")
+	)
 	(hierarchical_label "LED_ORANGE"
 		(shape output)
 		(at 106.68 43.18 0)
@@ -9215,17 +9213,6 @@
 			(justify left)
 		)
 		(uuid "39c27beb-f277-46eb-8891-e62e202a0253")
-	)
-	(hierarchical_label "MAX_3_DATA_READY"
-		(shape output)
-		(at 68.58 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3b07cd09-3298-42d8-8f76-28858500d02e")
 	)
 	(hierarchical_label "SD_CMD"
 		(shape input)
@@ -9380,6 +9367,17 @@
 			(justify left)
 		)
 		(uuid "62a0c5be-7c51-4939-9ba3-42cc986769a5")
+	)
+	(hierarchical_label "SPI_MOSI"
+		(shape input)
+		(at 68.58 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "651be49e-42db-43de-81fa-017ea4479f39")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
@@ -10162,6 +10160,17 @@
 		)
 		(uuid "e943c95b-3e24-44f4-82ec-7d8b3154e3d1")
 	)
+	(hierarchical_label "SD_CLK"
+		(shape bidirectional)
+		(at 106.68 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "eec543ba-cc08-4fed-9119-43b6eb8506a2")
+	)
 	(hierarchical_label "LR2021_BUSY"
 		(shape bidirectional)
 		(at 106.68 71.12 0)
@@ -10172,17 +10181,6 @@
 			(justify left)
 		)
 		(uuid "f24b44ab-79c0-45f2-bfed-febb3407810b")
-	)
-	(hierarchical_label "SD_CLK"
-		(shape bidirectional)
-		(at 106.68 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f69caf53-0a6c-42b3-9d7d-2c97421a94e6")
 	)
 	(hierarchical_label "BOOT_SW"
 		(shape input)
