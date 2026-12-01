@@ -1299,7 +1299,7 @@
 		)
 		(uuid "020cf696-0642-4802-9998-6c1a68951e60")
 	)
-	(text "Populate resistors for automatic turnon"
+	(text "R27: eFuse off in reset. Add R26 = auto-on."
 		(exclude_from_sim no)
 		(at 13.335 92.71 0)
 		(effects
@@ -1476,6 +1476,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d7d70ee3-8631-46e6-956e-955793218217")
+	)
+	(junction
+		(at 35.56 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e3dcdc17-4eb9-4339-953e-a3ce9f01eecd")
 	)
 	(junction
 		(at 80.01 67.31)
@@ -3509,7 +3515,7 @@
 	(symbol
 		(lib_id "Transistor_FET_Vishay:Si7232DN")
 		(at 134.62 29.21 0)
-		(unit 2)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3594,7 +3600,7 @@
 			(project "MIDAS-Micro"
 				(path "/091f347c-ad3c-4923-abe1-9dfb40841e4f/cc39b3ff-2e8a-4275-92bb-e0f567d05171"
 					(reference "Q2")
-					(unit 2)
+					(unit 1)
 				)
 			)
 		)
@@ -4000,7 +4006,7 @@
 	(symbol
 		(lib_id "Transistor_FET_Vishay:Si7232DN")
 		(at 53.34 29.21 0)
-		(unit 1)
+		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4085,7 +4091,7 @@
 			(project "MIDAS-Micro"
 				(path "/091f347c-ad3c-4923-abe1-9dfb40841e4f/cc39b3ff-2e8a-4275-92bb-e0f567d05171"
 					(reference "Q2")
-					(unit 1)
+					(unit 2)
 				)
 			)
 		)
@@ -4146,6 +4152,28 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 31.75 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" ""
 			(at 31.75 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4403,6 +4431,165 @@
 			(project "MIDAS-Micro"
 				(path "/091f347c-ad3c-4923-abe1-9dfb40841e4f/cc39b3ff-2e8a-4275-92bb-e0f567d05171"
 					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b12eee7b-324a-4a24-a6b8-7cc1350f4400")
+		(property "Reference" "#PWR0102"
+			(at 35.56 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.56 71.501 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "589c1c07-f336-4705-978f-9d8f4ff38f6b")
+		)
+		(instances
+			(project "MIDAS-Micro"
+				(path "/091f347c-ad3c-4923-abe1-9dfb40841e4f/cc39b3ff-2e8a-4275-92bb-e0f567d05171"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 35.56 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7db9dd0-162d-4dc5-826e-2e7e5f542715")
+		(property "Reference" "C26"
+			(at 35.179 59.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1uF"
+			(at 35.941 59.055 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 36.5252 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 35.56 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae33c895-55e7-402d-8528-73aea1e0ca84")
+		)
+		(pin "2"
+			(uuid "f88667fd-39f4-4e6c-9d0c-1bed2f3c1303")
+		)
+		(instances
+			(project "MIDAS-Micro"
+				(path "/091f347c-ad3c-4923-abe1-9dfb40841e4f/cc39b3ff-2e8a-4275-92bb-e0f567d05171"
+					(reference "C26")
 					(unit 1)
 				)
 			)
